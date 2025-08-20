@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:kontrolki="clr-namespace:Gerd_Project.Controls"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="Gerd_Project.DodajKontakt"
+             Title="DodajKontakt">
+    <kontrolki:KontrolkiKontaktow x:Name="KontrolaKontaktu"
+                              OnZapisz="KontrolaKontaktu_OnZapisz"
+                              OnCofnij="KontrolaKontaktu_OnCofnij"
+                              OnError="KontrolaKontaktu_OnError"/>
+</ContentPage>

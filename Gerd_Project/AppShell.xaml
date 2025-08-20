@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Gerd_Project.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Gerd_Project"
+    xmlns:views="clr-namespace:Gerd_Project"
+    Title="Gerd_Project">
+
+    <TabBar>
+        
+
+        <ShellContent
+            Title="O Aplikacji"
+            ContentTemplate="{DataTemplate views:O_aplikacji}" 
+            Icon="home.png"/>
+        <ShellContent
+            Title="Kontaky"
+            ContentTemplate="{DataTemplate local:Kontakty}" 
+            Icon="contactslist.Spng"/>
+
+
+    </TabBar>
+
+</Shell>
